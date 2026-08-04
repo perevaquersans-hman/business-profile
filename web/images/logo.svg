@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="coastalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#005d90" />
+      <stop offset="100%" stop-color="#006875" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="url(#coastalGrad)" />
+  <text x="100" y="125" font-family="Montserrat, sans-serif" font-weight="800" font-size="90" fill="#ffffff" text-anchor="middle">PV</text>
+  <circle cx="150" cy="50" r="16" fill="#9cecfb" />
+</svg>
